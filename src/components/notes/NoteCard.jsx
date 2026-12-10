@@ -1,9 +1,11 @@
+import { memo } from 'react';
 import { Link } from 'react-router-dom';
 import NoteBadges from './NoteBadges';
 import { formatDate } from '../../lib/format';
 
 const PREVIEW_LENGTH = 90;
 
+// React.memo: 필터·검색어를 바꿀 때 note 가 그대로인 카드는 다시 그리지 않는다
 function NoteCard({ note }) {
   const { id, title, category, status, content, created_at: createdAt } = note;
   const preview = content.length > PREVIEW_LENGTH ? `${content.slice(0, PREVIEW_LENGTH)}…` : content;
@@ -23,4 +25,4 @@ function NoteCard({ note }) {
   );
 }
 
-export default NoteCard;
+export default memo(NoteCard);
