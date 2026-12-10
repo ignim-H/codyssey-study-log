@@ -1,4 +1,5 @@
 import { NavLink, Link } from 'react-router-dom';
+import { useTheme } from '../../contexts/ThemeContext';
 
 const NAV_ITEMS = [
   { to: '/', label: '홈', end: true },
@@ -8,6 +9,8 @@ const NAV_ITEMS = [
 ];
 
 export default function Header() {
+  const { theme, toggleTheme } = useTheme();
+  const isDark = theme === 'dark';
 
   return (
     <header className="header">
@@ -27,6 +30,15 @@ export default function Header() {
             ))}
           </ul>
         </nav>
+        <button
+          type="button"
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={isDark ? '라이트 모드로 바꾸기' : '다크 모드로 바꾸기'}
+          aria-pressed={isDark}
+        >
+          {isDark ? '☀️' : '🌙'}
+        </button>
       </div>
     </header>
   );

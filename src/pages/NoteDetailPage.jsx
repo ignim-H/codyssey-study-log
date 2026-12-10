@@ -9,12 +9,14 @@ import NoteBadges from '../components/notes/NoteBadges';
 import { useNote } from '../hooks/useNote';
 import { useAsyncAction } from '../hooks/useAsyncAction';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+import { useToast } from '../contexts/ToastContext';
 import { deleteNote } from '../lib/notesApi';
 import { formatDate } from '../lib/format';
 
 export default function NoteDetailPage() {
   const { id } = useParams(); // 라우트 /notes/:id 의 :id
   const navigate = useNavigate();
+  const { showToast } = useToast();
   const { note, status, error, reload } = useNote(id);
   const { run: runDelete, pending: deleting, error: deleteError, clearError } = useAsyncAction(deleteNote);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -29,6 +31,7 @@ export default function NoteDetailPage() {
   const handleDelete = async () => {
     const { ok } = await runDelete(id);
     if (ok) {
+      showToast('기록을 삭제했어요.');
       navigate('/notes', { replace: true }); // 삭제 후 목록으로 → 목록이 새로 불러와져 갱신된다
     }
   };
