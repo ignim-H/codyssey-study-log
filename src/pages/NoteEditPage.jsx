@@ -7,18 +7,21 @@ import NoteForm from '../components/notes/NoteForm';
 import { useNote } from '../hooks/useNote';
 import { useAsyncAction } from '../hooks/useAsyncAction';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+import { useToast } from '../contexts/ToastContext';
 import { updateNote } from '../lib/notesApi';
 
 export default function NoteEditPage() {
   useDocumentTitle('기록 수정');
   const { id } = useParams();
   const navigate = useNavigate();
+  const { showToast } = useToast();
   const { note, status, error, reload } = useNote(id); // 기존 값을 먼저 불러온다
   const { run, pending, error: saveError } = useAsyncAction(updateNote);
 
   const handleSubmit = async (values) => {
     const { ok } = await run(id, values);
     if (ok) {
+      showToast('수정한 내용을 저장했어요.');
       navigate(`/notes/${id}`);
     }
   };
