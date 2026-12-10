@@ -3,7 +3,7 @@
 코디세이 미션을 하며 배운 **개념 · 미션 진행 · 트러블슈팅**을 카드로 기록하는 React 단일 페이지 앱(SPA)입니다.
 기록(`notes`) 하나를 **등록 · 조회 · 수정 · 삭제(CRUD)** 할 수 있고, 데이터는 Supabase(PostgreSQL)에 저장됩니다.
 
-- **배포 URL**: __DEPLOY_URL__
+- **배포 URL**: https://codyssey-study-log.vercel.app
 - **저장소**: https://github.com/ignim-H/codyssey-study-log
 - 코디세이 AI/SW 기초 · 웹 기초와 프론트엔드 미션 1-2
 

@@ -1,0 +1,561 @@
+$ cd ~/Documents/codyssey-study-log
+$ git init -b main
+Initialized empty Git repository in ~/Documents/codyssey-study-log/.git/
+
+$ git remote add origin https://github.com/ignim-H/codyssey-study-log.git
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Chore: Vite + React 18 프로젝트 생성, 폴더 역할 분리 준비, .env 는 .gitignore 처리"
+[main (root-commit) 1fd76fc] Chore: Vite + React 18 프로젝트 생성, 폴더 역할 분리 준비, .env 는 .gitignore 처리
+ 12 files changed, 2886 insertions(+)
+ create mode 100644 .env.example
+ create mode 100644 .gitignore
+ create mode 100644 .vercelignore
+ create mode 100644 index.html
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 public/favicon.svg
+ create mode 100644 src/App.jsx
+ create mode 100644 src/main.jsx
+ create mode 100644 src/styles/global.css
+ create mode 100644 vercel.json
+ create mode 100644 vite.config.js
+
+$ git push -u origin main
+To https://github.com/ignim-H/codyssey-study-log.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: 재사용 UI 컴포넌트 (Button, Input, Textarea, Select, Badge, Loading, ErrorState, EmptyState, AsyncContent)"
+[main f26cdc9] Feat: 재사용 UI 컴포넌트 (Button, Input, Textarea, Select, Badge, Loading, ErrorState, EmptyState, AsyncContent)
+ 11 files changed, 181 insertions(+)
+ create mode 100644 src/components/ui/AsyncContent.jsx
+ create mode 100644 src/components/ui/Badge.jsx
+ create mode 100644 src/components/ui/Button.jsx
+ create mode 100644 src/components/ui/EmptyState.jsx
+ create mode 100644 src/components/ui/ErrorState.jsx
+ create mode 100644 src/components/ui/Field.jsx
+ create mode 100644 src/components/ui/Input.jsx
+ create mode 100644 src/components/ui/Loading.jsx
+ create mode 100644 src/components/ui/Select.jsx
+ create mode 100644 src/components/ui/Spinner.jsx
+ create mode 100644 src/components/ui/Textarea.jsx
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: React Router 라우팅 7개 + 공통 레이아웃(헤더·네비게이션·푸터) + Not Found 페이지"
+[main 5f3278e] Feat: React Router 라우팅 7개 + 공통 레이아웃(헤더·네비게이션·푸터) + Not Found 페이지
+ 13 files changed, 186 insertions(+), 2 deletions(-)
+ create mode 100644 src/components/layout/Header.jsx
+ create mode 100644 src/components/layout/Layout.jsx
+ create mode 100644 src/components/layout/PageHeader.jsx
+ create mode 100644 src/hooks/useDocumentTitle.js
+ create mode 100644 src/pages/AboutPage.jsx
+ create mode 100644 src/pages/HomePage.jsx
+ create mode 100644 src/pages/NotFoundPage.jsx
+ create mode 100644 src/pages/NoteCreatePage.jsx
+ create mode 100644 src/pages/NoteDetailPage.jsx
+ create mode 100644 src/pages/NoteEditPage.jsx
+ create mode 100644 src/pages/NotesPage.jsx
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: Supabase 연동 + 목록/상세 조회 (useNotes·useNote 커스텀 훅, 로딩/에러/빈 상태)"
+[main 1984509] Feat: Supabase 연동 + 목록/상세 조회 (useNotes·useNote 커스텀 훅, 로딩/에러/빈 상태)
+ 14 files changed, 476 insertions(+), 4 deletions(-)
+ create mode 100644 src/components/notes/NoteBadges.jsx
+ create mode 100644 src/components/notes/NoteCard.jsx
+ create mode 100644 src/components/notes/NoteList.jsx
+ create mode 100644 src/hooks/useNote.js
+ create mode 100644 src/hooks/useNotes.js
+ create mode 100644 src/lib/constants.js
+ create mode 100644 src/lib/format.js
+ create mode 100644 src/lib/notesApi.js
+ create mode 100644 src/lib/supabase.js
+ create mode 100644 supabase/schema.sql
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteForm.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NotePreview.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useAsyncAction.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/validation.js', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: 등록/수정 폼 (controlled input, 필수값 검증, 제출 중 상태, 실패 표시, 실시간 미리보기)"
+[main 2b26f68] Feat: 등록/수정 폼 (controlled input, 필수값 검증, 제출 중 상태, 실패 표시, 실시간 미리보기)
+ 6 files changed, 272 insertions(+), 2 deletions(-)
+ create mode 100644 src/components/notes/NoteForm.jsx
+ create mode 100644 src/components/notes/NotePreview.jsx
+ create mode 100644 src/hooks/useAsyncAction.js
+ create mode 100644 src/lib/validation.js
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteForm.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NotePreview.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useAsyncAction.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/validation.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ConfirmDialog.jsx', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: 삭제 (확인 창 → 삭제 중 표시 → 목록으로 이동·갱신)"
+[main 232cea6] Feat: 삭제 (확인 창 → 삭제 중 표시 → 목록으로 이동·갱신)
+ 2 files changed, 81 insertions(+), 2 deletions(-)
+ create mode 100644 src/components/ui/ConfirmDialog.jsx
+
+$ git checkout -b feature/note-filters
+Switched to a new branch 'feature/note-filters'
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteForm.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NotePreview.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ConfirmDialog.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useAsyncAction.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/validation.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteFilters.jsx', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: 목록 필터·검색 (useMemo, React.memo)"
+[feature/note-filters 83343d4] Feat: 목록 필터·검색 (useMemo, React.memo)
+ 3 files changed, 79 insertions(+), 3 deletions(-)
+ create mode 100644 src/components/notes/NoteFilters.jsx
+
+$ git push -u origin feature/note-filters
+remote: 
+remote: Create a pull request for 'feature/note-filters' on GitHub by visiting:        
+remote:      https://github.com/ignim-H/codyssey-study-log/pull/new/feature/note-filters        
+remote: 
+To https://github.com/ignim-H/codyssey-study-log.git
+ * [new branch]      feature/note-filters -> feature/note-filters
+branch 'feature/note-filters' set up to track 'origin/feature/note-filters'.
+
+$ git checkout main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 5 commits.
+  (use "git push" to publish your local commits)
+
+$ git merge --no-ff feature/note-filters -m "Merge: feature/note-filters 브랜치 병합 (필터·검색)"
+Merge made by the 'ort' strategy.
+ src/components/notes/NoteCard.jsx    |  4 +++-
+ src/components/notes/NoteFilters.jsx | 41 ++++++++++++++++++++++++++++++++++++
+ src/pages/NotesPage.jsx              | 37 ++++++++++++++++++++++++++++++--
+ 3 files changed, 79 insertions(+), 3 deletions(-)
+ create mode 100644 src/components/notes/NoteFilters.jsx
+
+$ git checkout -b feature/global-context
+Switched to a new branch 'feature/global-context'
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteFilters.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteForm.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NotePreview.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ConfirmDialog.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useAsyncAction.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/validation.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Toast.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/contexts/ThemeContext.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/contexts/ToastContext.jsx', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Feat: 전역 상태 Context - 다크 모드 테마 + 저장/삭제 알림(Toast)"
+[feature/global-context 42ebf8d] Feat: 전역 상태 Context - 다크 모드 테마 + 저장/삭제 알림(Toast)
+ 8 files changed, 124 insertions(+), 1 deletion(-)
+ create mode 100644 src/components/ui/Toast.jsx
+ create mode 100644 src/contexts/ThemeContext.jsx
+ create mode 100644 src/contexts/ToastContext.jsx
+
+$ git push -u origin feature/global-context
+remote: 
+remote: Create a pull request for 'feature/global-context' on GitHub by visiting:        
+remote:      https://github.com/ignim-H/codyssey-study-log/pull/new/feature/global-context        
+remote: 
+To https://github.com/ignim-H/codyssey-study-log.git
+ * [new branch]      feature/global-context -> feature/global-context
+branch 'feature/global-context' set up to track 'origin/feature/global-context'.
+
+$ git checkout main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 7 commits.
+  (use "git push" to publish your local commits)
+
+$ git merge --no-ff feature/global-context -m "Merge: feature/global-context 브랜치 병합 (테마·알림 전역 상태)"
+Merge made by the 'ort' strategy.
+ src/components/layout/Header.jsx | 12 +++++++++++
+ src/components/ui/Toast.jsx      | 11 ++++++++++
+ src/contexts/ThemeContext.jsx    | 42 +++++++++++++++++++++++++++++++++++++++
+ src/contexts/ToastContext.jsx    | 43 ++++++++++++++++++++++++++++++++++++++++
+ src/main.jsx                     |  8 +++++++-
+ src/pages/NoteCreatePage.jsx     |  3 +++
+ src/pages/NoteDetailPage.jsx     |  3 +++
+ src/pages/NoteEditPage.jsx       |  3 +++
+ 8 files changed, 124 insertions(+), 1 deletion(-)
+ create mode 100644 src/components/ui/Toast.jsx
+ create mode 100644 src/contexts/ThemeContext.jsx
+ create mode 100644 src/contexts/ToastContext.jsx
+
+$ git add -A
+warning: in the working copy of '.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vercelignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/favicon.svg', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Header.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/Layout.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/layout/PageHeader.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteBadges.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteCard.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteFilters.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteForm.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NoteList.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/notes/NotePreview.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/AsyncContent.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Badge.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Button.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ConfirmDialog.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/EmptyState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/ErrorState.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Field.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Input.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Loading.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Select.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Spinner.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Textarea.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/ui/Toast.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/contexts/ThemeContext.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/contexts/ToastContext.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useAsyncAction.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useDocumentTitle.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNote.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hooks/useNotes.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/constants.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/format.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/notesApi.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/supabase.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/lib/validation.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HomePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFoundPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteCreatePage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteDetailPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NoteEditPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotesPage.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles/global.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/schema.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vercel.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'vite.config.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+
+$ git commit -m "Docs: README (실행 방법·기술 스택·구조·상태 흐름), Supabase schema.sql, 스크린샷"
+[main c9433df] Docs: README (실행 방법·기술 스택·구조·상태 흐름), Supabase schema.sql, 스크린샷
+ 15 files changed, 269 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 docs/screenshots/created-toast.png
+ create mode 100644 docs/screenshots/dark-list.png
+ create mode 100644 docs/screenshots/delete-confirm.png
+ create mode 100644 docs/screenshots/detail.png
+ create mode 100644 docs/screenshots/empty.png
+ create mode 100644 docs/screenshots/error.png
+ create mode 100644 docs/screenshots/form-server-error.png
+ create mode 100644 docs/screenshots/form-submitting.png
+ create mode 100644 docs/screenshots/form-validation.png
+ create mode 100644 docs/screenshots/home.png
+ create mode 100644 docs/screenshots/list.png
+ create mode 100644 docs/screenshots/loading.png
+ create mode 100644 docs/screenshots/mobile-list.png
+ create mode 100644 docs/screenshots/not-found.png
+
+$ git push origin main
+To https://github.com/ignim-H/codyssey-study-log.git
+   1fd76fc..c9433df  main -> main
+
